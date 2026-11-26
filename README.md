@@ -4,6 +4,12 @@ Colección de diez ejercicios. Empieza por [la guía del proyecto](GUIA-DEL-PROY
 
 Ejercicios de React Native con Expo, NestJS, TypeORM y PostgreSQL.
 
+## Entrega CRUD01 · Empleados y departamentos
+
+Backend que reúne las seis funciones de la tarea: alta, listado, borrado, modificación parcial, cambio de asociación por ID y consulta relacionada con un filtro parametrizado.
+
+Consulta [la entrega CRUD01](ENTREGA-CRUD01/README.md) para ver el código, las rutas y cómo arrancarlo.
+
 ## Ejercicio 01 · Game Vault
 
 Colección de videojuegos persistida en PostgreSQL. Incluye el reto de añadir el campo `genero` en la Entity, la base de datos, la respuesta JSON y las tarjetas del móvil.
@@ -12,7 +18,7 @@ Consulta [las instrucciones del ejercicio](EJERCICIO-01/README.md) y [las compro
 
 ## Ejercicio 02 · CineBox
 
-Colección de películas con `repository.find()` y el campo persistente `favorita`, representado con ♥ / ♡. Consulta [las instrucciones](EJERCICIO-02/README.md).
+Colección de películas con `repository.find()` y el campo persistente `favorita`, representado como ♥ o ♡. Consulta [las instrucciones](EJERCICIO-02/README.md).
 
 ## Ejercicio 03 · Pet Profile
 
